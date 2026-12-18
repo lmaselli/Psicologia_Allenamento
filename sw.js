@@ -1,7 +1,7 @@
 /* Psicologia generale – Allenamento: service worker
    Prima la cache per i file dell'app: dopo la prima apertura funziona senza rete.
    Per pubblicare un aggiornamento: sostituire index.html e cambiare VERSIONE qui sotto. */
-const VERSIONE = 'psicogen-v1';
+const VERSIONE = 'psicogen-v2';
 const GUSCIO = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(GUSCIO)).catch(() => {})); });
 self.addEventListener('activate', e => {
